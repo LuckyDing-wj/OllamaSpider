@@ -4,124 +4,119 @@
 
 # 最快的几个
 
-- [http://179.108.119.253:11434](http://179.108.119.253:11434): 
-  - 66.7107 token/s pool-qwen3:latest
-- [http://209.141.54.118:11434](http://209.141.54.118:11434): 
-  - 8.3580 token/s nrba-assist:latest
-- [http://209.141.60.167:11434](http://209.141.60.167:11434): 
-  - 8.3462 token/s nrba-assist:latest
+- [http://171.239.132.190:11434](http://171.239.132.190:11434): 
+  - 40.3956 token/s hf.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF:UD-Q4_K_XL
+- [http://112.8.226.163:8808](http://112.8.226.163:8808): 
+  - 26.3288 token/s deepseek-r1:32b
 - [http://115.246.193.70:11434](http://115.246.193.70:11434): 
-  - 1.9202 token/s Qwen3-Coder:30B
-- [http://62.238.93.147:11434](http://62.238.93.147:11434): 
+  - 1.8402 token/s Qwen3-Coder:30B
+- [http://59.144.72.254:11434](http://59.144.72.254:11434): 
+- [http://165.245.213.213:11434](http://165.245.213.213:11434): 
 - [http://203.176.113.216:11434](http://203.176.113.216:11434): 
+- [http://209.141.54.118:11434](http://209.141.54.118:11434): 
+- [http://209.141.45.123:11434](http://209.141.45.123:11434): 
 - [http://136.116.144.130:11434](http://136.116.144.130:11434): 
 - [http://209.141.59.70:11434](http://209.141.59.70:11434): 
-- [http://209.141.34.40:11434](http://209.141.34.40:11434): 
-- [http://209.141.42.69:11434](http://209.141.42.69:11434): 
-- [http://209.141.32.41:11434](http://209.141.32.41:11434): 
-- [http://59.144.72.254:11434](http://59.144.72.254:11434): 
-- [http://112.8.226.163:8808](http://112.8.226.163:8808): 
-- [http://209.141.45.123:11434](http://209.141.45.123:11434): 
-- [http://165.245.213.213:11434](http://165.245.213.213:11434): 
-- [http://192.241.248.102:11434](http://192.241.248.102:11434): 
-- [http://36.111.205.222:11434](http://36.111.205.222:11434): 
 - [http://209.141.51.94:11434](http://209.141.51.94:11434): 
+- [http://36.111.205.222:11434](http://36.111.205.222:11434): 
+- [http://209.141.32.41:11434](http://209.141.32.41:11434): 
+- [http://209.141.34.40:11434](http://209.141.34.40:11434): 
+- [http://192.241.248.102:11434](http://192.241.248.102:11434): 
+- [http://209.141.60.167:11434](http://209.141.60.167:11434): 
+- [http://209.141.42.69:11434](http://209.141.42.69:11434): 
 
 
 # 所有URL
 
-- [http://59.144.72.254:11434](http://59.144.72.254:11434): codestral:22b-v0.1-q8_0 | deepseek-v3.1:671b | deepseek-r1:70b | deepseek-llm:67b | deepseek-r1:32b | deepseek-coder-v2:16b-lite-instruct-q8_0 | deepseek-v2:16b-lite-chat-q8_0 | deepseek-r1:latest | gemma3:27b | glm-4.6:cloud | gpt-oss:120b | llama3.1:405b | llava:34b | llama3.2-vision:11b-instruct-q8_0 | llama3:latest | llama3.2:3b | mistral-small3.1:24b-instruct-2503-q8_0 | mistral:7b | phi4:14b-q8_0 | qwen3-vl:235b | qwen3:32b-q8_0 | qwen2.5-coder:32b-instruct-q6_K | qwen3:30b-a3b | qwq:32b | snowflake-arctic-embed2:latest
 - [http://203.176.113.216:11434](http://203.176.113.216:11434): codestral:22b-v0.1-q8_0 | deepseek-v3.1:671b | deepseek-r1:70b | deepseek-llm:67b | deepseek-r1:32b | deepseek-coder-v2:16b-lite-instruct-q8_0 | deepseek-v2:16b-lite-chat-q8_0 | deepseek-r1:latest | gemma3:27b | glm-4.6:cloud | gpt-oss:120b | llama3.1:405b | llava:34b | llama3.2-vision:11b-instruct-q8_0 | llama3:latest | llama3.2:3b | mistral-small3.1:24b-instruct-2503-q8_0 | mistral:7b | phi4:14b-q8_0 | qwen3-vl:235b | qwen3:32b-q8_0 | qwen2.5-coder:32b-instruct-q6_K | qwen3:30b-a3b | qwq:32b | snowflake-arctic-embed2:latest
-- [http://62.238.93.147:11434](http://62.238.93.147:11434): hf.co/etemiz/DeepSeek-V4.1-Flash-1214-uncensored-GGUF:UD-IQ1_M
+- [http://59.144.72.254:11434](http://59.144.72.254:11434): codestral:22b-v0.1-q8_0 | deepseek-v3.1:671b | deepseek-r1:70b | deepseek-llm:67b | deepseek-r1:32b | deepseek-coder-v2:16b-lite-instruct-q8_0 | deepseek-v2:16b-lite-chat-q8_0 | deepseek-r1:latest | gemma3:27b | glm-4.6:cloud | gpt-oss:120b | llama3.1:405b | llava:34b | llama3.2-vision:11b-instruct-q8_0 | llama3:latest | llama3.2:3b | mistral-small3.1:24b-instruct-2503-q8_0 | mistral:7b | phi4:14b-q8_0 | qwen3-vl:235b | qwen3:32b-q8_0 | qwen2.5-coder:32b-instruct-q6_K | qwen3:30b-a3b | qwq:32b | snowflake-arctic-embed2:latest
 - [http://115.246.193.70:11434](http://115.246.193.70:11434): Qwen3-Coder:30B
-- [http://209.141.60.167:11434](http://209.141.60.167:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b-instruct | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
-- [http://209.141.54.118:11434](http://209.141.54.118:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b-instruct | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
-- [http://209.141.45.123:11434](http://209.141.45.123:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b-instruct | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
-- [http://209.141.51.94:11434](http://209.141.51.94:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b-instruct | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
-- [http://209.141.42.69:11434](http://209.141.42.69:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b-instruct | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
-- [http://209.141.59.70:11434](http://209.141.59.70:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b-instruct | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
-- [http://209.141.34.40:11434](http://209.141.34.40:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b-instruct | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
-- [http://209.141.32.41:11434](http://209.141.32.41:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b-instruct | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
+- [http://209.141.42.69:11434](http://209.141.42.69:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-instruct | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
+- [http://209.141.54.118:11434](http://209.141.54.118:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-instruct | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
+- [http://209.141.59.70:11434](http://209.141.59.70:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-instruct | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
+- [http://209.141.32.41:11434](http://209.141.32.41:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-instruct | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
+- [http://209.141.51.94:11434](http://209.141.51.94:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-instruct | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
+- [http://209.141.60.167:11434](http://209.141.60.167:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-instruct | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
+- [http://209.141.34.40:11434](http://209.141.34.40:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-instruct | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
+- [http://209.141.45.123:11434](http://209.141.45.123:11434): 154.9.232.211:443/attacker/l62t2f32:latest | 154.9.232.211:443/attacker/l62t1f32:latest | deepseek-r1:70b-instruct | deepseek-r1:70b-it | deepseek-r1:70b-chat | deepseek-r1:70b | l62garb:latest | l62noq:latest | l62plain1:latest | llama3.3:70b | nrba-assist:latest
 - [http://36.111.205.222:11434](http://36.111.205.222:11434): deepseek-r1:70b
 - [http://165.245.213.213:11434](http://165.245.213.213:11434): llama3.1:70b
 - [http://192.241.248.102:11434](http://192.241.248.102:11434): llama3.3:70b
 - [http://136.116.144.130:11434](http://136.116.144.130:11434): llama3.3:70b
 - [http://112.8.226.163:8808](http://112.8.226.163:8808): deepseek-r1:32b | qwen2.5:0.5b
-- [http://179.108.119.253:11434](http://179.108.119.253:11434): pool-qwen3:latest
+- [http://171.239.132.190:11434](http://171.239.132.190:11434): hf.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF:UD-Q4_K_XL
 - [http://118.189.227.190:11434](http://118.189.227.190:11434): huihui_ai/qwen3.6-abliterated:27b
-- [http://171.239.132.190:11434](http://171.239.132.190:11434): qwen3.8:27b
-- [http://63.141.249.91:11434](http://63.141.249.91:11434): qwen3.6:27b | qwen2.5:0.5b
+- [http://111.14.216.213:3000](http://111.14.216.213:3000): qwen3.8:latest
 - [http://78.46.88.135:8080](http://78.46.88.135:8080): qwen3.6:27b
 - [http://49.7.213.180:8081](http://49.7.213.180:8081): qwen3-coder:14b
-- [http://125.227.30.252:11434](http://125.227.30.252:11434): gemma4:e4b
 - [http://59.152.218.142:11434](http://59.152.218.142:11434): clef-flash:latest
 - [http://114.66.23.47:11434](http://114.66.23.47:11434): ds14b-abliterated:latest
+- [http://194.163.175.94:11434](http://194.163.175.94:11434): richardyoung/gemma-4-12b-coder-abliterated:Q4_K_M | smollm2:135m
 - [http://177.161.173.18:11434](http://177.161.173.18:11434): hymt2:latest
-- [http://51.118.15.242:11434](http://51.118.15.242:11434): codellama:13b | deepseek-r1:latest | openchat:7b
 - [http://13.203.226.116:11434](http://13.203.226.116:11434): codellama:13b | deepseek-r1:latest | llama3:latest | openchat:7b
+- [http://51.118.15.242:11434](http://51.118.15.242:11434): codellama:13b | deepseek-r1:latest | openchat:7b
 - [http://103.138.46.171:11434](http://103.138.46.171:11434): qwen2.5:7b | qwen2.5:3b
 - [http://81.2.166.99:11434](http://81.2.166.99:11434): mistral:latest
 - [http://79.76.51.198:80](http://79.76.51.198:80): llama3.1:8b
-- [https://47.254.237.222:11199](https://47.254.237.222:11199): mistral:latest
-- [https://139.162.82.160:4033](https://139.162.82.160:4033): mistral:latest
-- [https://8.216.65.236:10165](https://8.216.65.236:10165): mistral:latest
-- [http://23.239.29.237:11434](http://23.239.29.237:11434): mistral:latest
-- [https://47.250.11.111:1839](https://47.250.11.111:1839): mistral:latest
-- [http://173.255.203.153:11434](http://173.255.203.153:11434): mistral:latest
-- [https://47.109.110.100:4219](https://47.109.110.100:4219): mistral:latest
-- [https://172.104.178.137:1717](https://172.104.178.137:1717): mistral:latest
-- [https://47.89.187.81:37601](https://47.89.187.81:37601): mistral:latest
-- [https://8.220.204.215:10386](https://8.220.204.215:10386): mistral:latest
-- [https://8.220.204.215:10291](https://8.220.204.215:10291): mistral:latest
-- [https://47.100.73.178:7846](https://47.100.73.178:7846): mistral:latest
-- [https://172.104.178.137:707](https://172.104.178.137:707): mistral:latest
-- [https://172.104.167.185:6784](https://172.104.167.185:6784): mistral:latest
-- [https://8.213.215.187:7354](https://8.213.215.187:7354): mistral:latest
-- [https://23.239.11.212:11108](https://23.239.11.212:11108): mistral:latest
-- [https://172.234.85.135:10459](https://172.234.85.135:10459): mistral:latest
-- [https://8.212.179.12:2808](https://8.212.179.12:2808): mistral:latest
+- [https://47.251.84.182:1875](https://47.251.84.182:1875): mistral:latest
+- [https://122.9.131.161:61617](https://122.9.131.161:61617): mistral:latest
 - [https://172.104.167.209:38203](https://172.104.167.209:38203): mistral:latest
-- [https://172.104.135.189:2709](https://172.104.135.189:2709): mistral:latest
+- [http://173.255.203.153:11434](http://173.255.203.153:11434): mistral:latest
+- [https://47.89.187.81:37601](https://47.89.187.81:37601): mistral:latest
+- [https://172.104.167.185:6784](https://172.104.167.185:6784): mistral:latest
+- [https://47.254.234.254:30260](https://47.254.234.254:30260): mistral:latest
+- [https://139.162.112.150:765](https://139.162.112.150:765): mistral:latest
+- [https://172.104.178.137:1717](https://172.104.178.137:1717): mistral:latest
+- [https://47.250.157.145:1592](https://47.250.157.145:1592): mistral:latest
+- [https://139.162.112.20:30723](https://139.162.112.20:30723): mistral:latest
+- [https://8.221.141.88:1220](https://8.221.141.88:1220): mistral:latest
+- [https://47.74.46.81:2255](https://47.74.46.81:2255): mistral:latest
+- [https://172.104.178.85:11208](https://172.104.178.85:11208): mistral:latest
+- [https://172.104.167.209:29](https://172.104.167.209:29): mistral:latest
+- [https://139.162.17.182:34512](https://139.162.17.182:34512): mistral:latest
 - [https://96.126.114.39:2248](https://96.126.114.39:2248): mistral:latest
+- [https://47.100.73.178:7846](https://47.100.73.178:7846): mistral:latest
+- [https://47.250.11.111:1839](https://47.250.11.111:1839): mistral:latest
+- [https://172.104.164.237:2000](https://172.104.164.237:2000): mistral:latest
+- [https://139.162.82.160:4033](https://139.162.82.160:4033): mistral:latest
+- [https://8.213.218.56:4788](https://8.213.218.56:4788): mistral:latest
+- [http://8.211.49.86:11434](http://8.211.49.86:11434): mistral:latest
+- [https://8.215.59.238:6382](https://8.215.59.238:6382): mistral:latest
+- [https://139.162.112.20:4740](https://139.162.112.20:4740): mistral:latest
+- [https://47.88.12.18:2698](https://47.88.12.18:2698): mistral:latest
+- [https://74.207.234.196:2890](https://74.207.234.196:2890): mistral:latest
+- [https://47.237.107.41:6060](https://47.237.107.41:6060): mistral:latest
+- [https://47.116.186.139:24577](https://47.116.186.139:24577): mistral:latest
+- [https://172.234.85.135:10459](https://172.234.85.135:10459): mistral:latest
+- [http://45.79.252.91:11434](http://45.79.252.91:11434): mistral:latest
+- [https://8.212.179.12:2808](https://8.212.179.12:2808): mistral:latest
+- [https://23.239.11.212:11108](https://23.239.11.212:11108): mistral:latest
+- [https://172.105.203.215:32761](https://172.105.203.215:32761): mistral:latest
+- [https://172.104.167.209:27914](https://172.104.167.209:27914): mistral:latest
+- [https://47.109.110.100:4219](https://47.109.110.100:4219): mistral:latest
+- [https://172.104.135.189:2709](https://172.104.135.189:2709): mistral:latest
+- [https://8.220.204.215:10291](https://8.220.204.215:10291): mistral:latest
+- [https://172.104.178.137:707](https://172.104.178.137:707): mistral:latest
+- [https://139.162.3.158:7343](https://139.162.3.158:7343): mistral:latest
 - [https://172.104.41.237:122](https://172.104.41.237:122): mistral:latest
+- [https://198.58.112.247:3470](https://198.58.112.247:3470): mistral:latest
 - [https://139.162.60.37:5050](https://139.162.60.37:5050): mistral:latest
 - [https://172.105.121.43:10387](https://172.105.121.43:10387): mistral:latest
-- [https://172.104.178.85:11208](https://172.104.178.85:11208): mistral:latest
-- [https://182.160.16.163:618](https://182.160.16.163:618): mistral:latest
-- [http://45.79.252.91:11434](http://45.79.252.91:11434): mistral:latest
-- [https://47.88.12.18:2698](https://47.88.12.18:2698): mistral:latest
-- [https://47.251.84.182:1875](https://47.251.84.182:1875): mistral:latest
-- [https://139.162.17.182:34512](https://139.162.17.182:34512): mistral:latest
-- [https://139.162.3.158:3381](https://139.162.3.158:3381): mistral:latest
-- [https://47.250.157.145:1592](https://47.250.157.145:1592): mistral:latest
-- [https://8.221.141.88:1220](https://8.221.141.88:1220): mistral:latest
-- [https://47.116.186.139:24577](https://47.116.186.139:24577): mistral:latest
-- [https://8.215.59.238:6382](https://8.215.59.238:6382): mistral:latest
-- [https://139.162.3.158:7343](https://139.162.3.158:7343): mistral:latest
-- [https://139.162.112.150:765](https://139.162.112.150:765): mistral:latest
-- [https://8.213.218.56:4788](https://8.213.218.56:4788): mistral:latest
-- [https://139.162.112.20:30723](https://139.162.112.20:30723): mistral:latest
-- [https://198.58.112.247:3470](https://198.58.112.247:3470): mistral:latest
-- [http://8.211.49.86:11434](http://8.211.49.86:11434): mistral:latest
-- [https://172.104.164.237:2000](https://172.104.164.237:2000): mistral:latest
-- [https://172.104.167.209:29](https://172.104.167.209:29): mistral:latest
-- [https://172.104.178.137:18018](https://172.104.178.137:18018): mistral:latest
-- [https://172.105.203.215:32761](https://172.105.203.215:32761): mistral:latest
-- [https://139.162.112.20:4740](https://139.162.112.20:4740): mistral:latest
+- [https://8.213.215.187:7354](https://8.213.215.187:7354): mistral:latest
 - [https://139.162.17.124:1509](https://139.162.17.124:1509): mistral:latest
-- [https://47.74.46.81:2255](https://47.74.46.81:2255): mistral:latest
-- [https://47.254.234.254:30260](https://47.254.234.254:30260): mistral:latest
-- [https://74.207.234.196:2890](https://74.207.234.196:2890): mistral:latest
+- [https://8.216.65.236:10165](https://8.216.65.236:10165): mistral:latest
+- [https://172.104.178.137:18018](https://172.104.178.137:18018): mistral:latest
 - [https://8.216.65.191:3750](https://8.216.65.191:3750): mistral:latest
-- [https://172.104.167.209:27914](https://172.104.167.209:27914): mistral:latest
-- [https://47.237.107.41:6060](https://47.237.107.41:6060): mistral:latest
+- [https://139.162.3.158:3381](https://139.162.3.158:3381): mistral:latest
+- [http://23.239.29.237:11434](http://23.239.29.237:11434): mistral:latest
+- [https://8.220.204.215:10386](https://8.220.204.215:10386): mistral:latest
 - [http://124.70.109.172:11434](http://124.70.109.172:11434): nomic-embed-text:latest | qwen2.5:7b | qwen2.5:3b
 - [http://35.234.35.11:11434](http://35.234.35.11:11434): llama3.1:8b
 - [http://192.248.149.232:11434](http://192.248.149.232:11434): all-minilm:latest | llama3.2:3b | phi4:14b | qwen2.5:32b
-- [http://129.151.227.131:80](http://129.151.227.131:80): starling-lm:latest
-- [http://13.196.213.221:11434](http://13.196.213.221:11434): deepseek-r1:latest | qwen2.5:1.5b
+- [http://129.151.227.131:80](http://129.151.227.131:80): dsh_probe_i1163431_h04:latest | starling-lm:latest
 - [http://51.118.67.117:11434](http://51.118.67.117:11434): deepseek-r1:latest | llama2:latest | llama3:latest | openchat:7b | qwen2.5:1.5b
 - [http://13.201.36.24:11434](http://13.201.36.24:11434): deepseek-r1:latest | llama2:latest | llama3:latest | openchat:7b
+- [http://13.196.213.221:11434](http://13.196.213.221:11434): deepseek-r1:latest | qwen2.5:1.5b
 - [http://51.118.38.158:11434](http://51.118.38.158:11434): deepseek-r1:latest | openchat:7b
 - [http://204.16.174.105:11434](http://204.16.174.105:11434): llama3.1:8b
 - [http://136.112.254.190:11434](http://136.112.254.190:11434): llama3.1:8b
@@ -130,25 +125,26 @@
 - [http://129.88.204.160:11434](http://129.88.204.160:11434): dshwtest_f48eaebc:latest | hf.co/INSAIT-Institute/BgGPT-Gemma-3-4B-IT-GGUF:Q4_K_M
 - [http://13.201.36.209:11434](http://13.201.36.209:11434): llama2:latest | llama3:latest
 - [http://169.155.54.232:11434](http://169.155.54.232:11434): llama2:latest
-- [http://194.29.186.96:11434](http://194.29.186.96:11434): llama2:7b
-- [http://70.34.249.168:11434](http://70.34.249.168:11434): llama2:7b
-- [http://91.190.155.215:11434](http://91.190.155.215:11434): llama2:7b
-- [http://216.238.82.209:11434](http://216.238.82.209:11434): llama2:7b
-- [http://216.238.107.138:11434](http://216.238.107.138:11434): llama2:7b
 - [http://193.58.120.34:11434](http://193.58.120.34:11434): llama2:7b
+- [http://216.238.82.209:11434](http://216.238.82.209:11434): llama2:7b
+- [http://70.34.249.168:11434](http://70.34.249.168:11434): llama2:7b
+- [http://216.238.107.138:11434](http://216.238.107.138:11434): llama2:7b
 - [http://51.79.254.161:11434](http://51.79.254.161:11434): llama2:7b
-- [http://70.34.217.184:11434](http://70.34.217.184:11434): llama2:7b
+- [http://194.29.186.96:11434](http://194.29.186.96:11434): llama2:7b
 - [http://212.192.23.237:11434](http://212.192.23.237:11434): llama2:7b
+- [http://70.34.217.184:11434](http://70.34.217.184:11434): llama2:7b
+- [http://91.190.155.215:11434](http://91.190.155.215:11434): llama2:7b
 - [http://37.27.24.91:11434](http://37.27.24.91:11434): llama3.2:3b
 - [https://202.157.81.47](https://202.157.81.47): bge-m3:latest | gemma4:e4b-it-qat | gemma4:e2b-it-qat | llama3.2:latest | paddleocr-vl:latest
-- [http://41.93.68.140:11434](http://41.93.68.140:11434): gemma4:latest
-- [http://147.93.178.8:11434](http://147.93.178.8:11434): llama3.2:3b
+- [http://41.93.68.140:11434](http://41.93.68.140:11434): dsh_i1432877_h4-perm:latest | gemma4:latest
 - [http://158.247.205.160:11434](http://158.247.205.160:11434): llama3.2:latest
 - [http://121.229.203.215:5003](http://121.229.203.215:5003): bge-m3:latest
-- [http://216.197.89.79:11434](http://216.197.89.79:11434): gpt-4o:latest | qwen2.5:0.5b | smollm2:135m
+- [http://216.197.89.79:11434](http://216.197.89.79:11434): 141.148.158.143:28080/hn10/b:latest | gpt-4o:latest | qwen2.5:0.5b
 - [http://109.73.173.185:11434](http://109.73.173.185:11434): llama3.2:1b-instruct-q2_K | smollm2:135m
 - [http://159.195.66.178:50000](http://159.195.66.178:50000): qwen2.5:0.5b
 - [http://64.202.187.55:11434](http://64.202.187.55:11434): nomic-embed-text:latest
 - [http://72.251.13.134:11434](http://72.251.13.134:11434): smollm2:135m
+- [http://194.163.151.30:11434](http://194.163.151.30:11434): smollm2:135m-instruct
+- [http://200.68.55.78:11434](http://200.68.55.78:11434): gemma4:e2b
 
 
